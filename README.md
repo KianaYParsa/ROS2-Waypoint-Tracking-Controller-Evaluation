@@ -30,11 +30,11 @@ controllers respond as route geometry becomes increasingly demanding.
 [**Quick Start**](#-quick-start) ·
 [**Results**](#-visual-results) ·
 [**Notebook**](#-interactive-notebook) ·
-[**Dataset**](results/)
+[**Dataset**](project/results/)
 
 <br>
 
-<img src="results/figures/custom_routes_preview.png" alt="Easy, medium, and hard routes" width="880">
+<img src="project/results/figures/custom_routes_preview.png" alt="Easy, medium, and hard routes" width="880">
 
 <sub>The easy, medium, and hard reference routes used in the evaluation.</sub>
 
@@ -106,9 +106,9 @@ steering effort should be interpreted together with accuracy.
 
 All nine controller-route combinations reached the target of ten complete runs.
 The validation record is available in
-[`results/final_10runs_report.txt`](results/final_10runs_report.txt), while aggregated
+[`results/final_10runs_report.txt`](project/results/final_10runs_report.txt), while aggregated
 statistics are stored in
-[`results/controller_comparison_grouped_stats.csv`](results/controller_comparison_grouped_stats.csv).
+[`results/controller_comparison_grouped_stats.csv`](project/results/controller_comparison_grouped_stats.csv).
 
 | Controller | Route | Mean lateral distance | Mean max. distance | Mean time (s) |
 |---|---|---:|---:|---:|
@@ -130,21 +130,21 @@ statistics are stored in
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="results/figures/mean_avg_lateral_distance.png" alt="Mean lateral distance" width="100%"><br>
+      <img src="project/results/figures/mean_avg_lateral_distance.png" alt="Mean lateral distance" width="100%"><br>
       <strong>Mean lateral tracking error</strong>
     </td>
     <td align="center" width="50%">
-      <img src="results/figures/mean_completion_time.png" alt="Mean completion time" width="100%"><br>
+      <img src="project/results/figures/mean_completion_time.png" alt="Mean completion time" width="100%"><br>
       <strong>Mean route completion time</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="results/figures/trajectory_overlay_easy.png" alt="Easy trajectory overlay" width="100%"><br>
+      <img src="project/results/figures/trajectory_overlay_easy.png" alt="Easy trajectory overlay" width="100%"><br>
       <strong>Easy-route trajectory overlay</strong>
     </td>
     <td align="center" width="50%">
-      <img src="results/figures/trajectory_overlay_hard.png" alt="Hard trajectory overlay" width="100%"><br>
+      <img src="project/results/figures/trajectory_overlay_hard.png" alt="Hard trajectory overlay" width="100%"><br>
       <strong>Hard-route trajectory overlay</strong>
     </td>
   </tr>
@@ -152,7 +152,7 @@ statistics are stored in
 
 <div align="center">
 
-**See the complete gallery in [`results/figures/`](results/figures/).**
+**See the complete gallery in [`results/figures/`](project/results/figures/).**
 
 </div>
 
@@ -160,21 +160,19 @@ statistics are stored in
 
 ```text
 .
-├── src/
-│   ├── wayp_plan_tools/              # Controller and waypoint nodes
-│   └── sim_wayp_plan_tools/          # Gazebo integration and CSV tools
-├── results/
-│   ├── follow_the_carrot/            # Per-route experiment CSV files
-│   ├── pure_pursuit/
-│   ├── stanley/
-│   └── figures/                      # Charts and trajectory plots
-├── run_controller_route_with_csv.sh  # Generic experiment runner
-├── run_complete_to_10.sh             # Repeated-run collector
-├── run_gazebo.sh                     # Headless simulation
-├── run_gazebo_gui.sh                 # Graphical simulation
-├── plot_custom_tracks.py             # Route preview utility
-├── requirements.txt                  # Python dependencies
-└── Waypoint_Controller_Comparison_Interactive_Notebook.ipynb
+├── README.md                          # Main project documentation
+└── project/                           # Complete ROS 2 workspace
+    ├── src/
+    │   ├── wayp_plan_tools/           # Controller and waypoint nodes
+    │   └── sim_wayp_plan_tools/       # Gazebo integration and CSV tools
+    ├── results/                       # Dataset, statistics, and figures
+    ├── run_controller_route_with_csv.sh
+    ├── run_complete_to_10.sh
+    ├── run_gazebo.sh
+    ├── run_gazebo_gui.sh
+    ├── plot_custom_tracks.py
+    ├── requirements.txt
+    └── Waypoint_Controller_Comparison_Interactive_Notebook.ipynb
 ```
 
 Generated `build/`, `install/`, and `log/` directories are excluded and must be
@@ -211,6 +209,7 @@ sudo apt install \
 ```bash
 git clone https://github.com/KianaYParsa/ROS2-Waypoint-Tracking-Controller-Evaluation.git
 cd ROS2-Waypoint-Tracking-Controller-Evaluation
+cd project
 
 source /opt/ros/humble/setup.bash
 colcon build \
@@ -236,7 +235,7 @@ chmod +x ./*.sh
 
 ## 🏁 Quick start
 
-Build the workspace, then open two terminals at the repository root.
+Build the workspace, then open two terminals inside the `project/` directory.
 
 **Terminal 1 — start Gazebo:**
 
@@ -293,7 +292,7 @@ Collect up to ten complete runs for every pair:
 The notebook provides controller and route selectors, optional experiment execution,
 CSV validation, statistical summaries, and visualization tools.
 
-Start Jupyter from the repository root:
+Start Jupyter from the `project/` directory:
 
 ```bash
 source /opt/ros/humble/setup.bash
@@ -352,7 +351,7 @@ Verify that `DISPLAY` or `WAYLAND_DISPLAY` is available, or use `./run_gazebo.sh
 
 **Notebook cannot find the workspace**
 
-Stop Jupyter and launch it again from the repository root.
+Stop Jupyter and launch it again from the `project/` directory.
 
 ## 🔁 Reproducibility notes
 
