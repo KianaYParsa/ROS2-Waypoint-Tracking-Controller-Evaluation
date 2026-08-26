@@ -1,0 +1,20 @@
+Final 10-run collection report
+Generated: 2026-07-17 03:28:07
+Target per controller-route pair: 10
+
+controller,route,complete_runs,target_ready
+follow_the_carrot,easy,10,true
+follow_the_carrot,medium,10,true
+follow_the_carrot,hard,10,true
+pure_pursuit,easy,10,true
+pure_pursuit,medium,10,true
+pure_pursuit,hard,10,true
+stanley,easy,10,true
+stanley,medium,10,true
+stanley,hard,10,true
+
+Total complete runs: 90
+All pairs ready: true
+Original 27 run files unchanged: true
+Session logs: /home/mahdi/sim_wayp_ws/test_logs/final_10runs/20260717_004843
+Run records: /home/mahdi/sim_wayp_ws/test_logs/final_10runs/20260717_004843/run_records.tsv

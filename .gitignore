@@ -1,0 +1,28 @@
+# ROS 2 / colcon generated directories
+build/
+install/
+log/
+
+# Runtime and temporary experiment output
+test_logs/
+test_runs/
+results_archive_*/
+*.log
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+jupyter_env/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups
+*.bak
+*~

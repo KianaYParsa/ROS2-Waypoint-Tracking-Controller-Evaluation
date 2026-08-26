@@ -1,0 +1,19 @@
+Preliminary 3-run verification report
+Generated: 2026-07-17 00:05:21
+Expected attempts: 27
+Complete runs: 27
+Missing/incomplete runs: 0
+
+Per controller-route pair:
+follow_the_carrot  easy   complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.019667 mean_MAX_LAT_DISTANCE=0.069533
+follow_the_carrot  medium complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.027833 mean_MAX_LAT_DISTANCE=0.110367
+follow_the_carrot  hard   complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.031167 mean_MAX_LAT_DISTANCE=0.138200
+pure_pursuit       easy   complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.009633 mean_MAX_LAT_DISTANCE=0.047933
+pure_pursuit       medium complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.023600 mean_MAX_LAT_DISTANCE=0.141533
+pure_pursuit       hard   complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.034967 mean_MAX_LAT_DISTANCE=0.138933
+stanley            easy   complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.118833 mean_MAX_LAT_DISTANCE=0.383933
+stanley            medium complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.157700 mean_MAX_LAT_DISTANCE=0.542900
+stanley            hard   complete=3/3 missing=0 mean_AVG_LAT_DISTANCE=0.173933 mean_MAX_LAT_DISTANCE=0.649767
+
+Incomplete attempts:
+None

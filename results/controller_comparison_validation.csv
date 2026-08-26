@@ -1,0 +1,10 @@
+controller,route,complete_runs,preliminary_ready,final_ready
+follow_the_carrot,easy,10,True,True
+follow_the_carrot,medium,10,True,True
+follow_the_carrot,hard,10,True,True
+pure_pursuit,easy,10,True,True
+pure_pursuit,medium,10,True,True
+pure_pursuit,hard,10,True,True
+stanley,easy,10,True,True
+stanley,medium,10,True,True
+stanley,hard,10,True,True
